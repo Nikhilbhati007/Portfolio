@@ -1,0 +1,17 @@
+{
+  "name": "alex-developer-portfolio",
+  "version": "1.0.0",
+  "description": "Premium professional portfolio website with resume, blogs, and contact capabilities.",
+  "scripts": {
+    "start": "npx -y live-server"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Alex Rivera",
+  "license": "ISC"
+}
