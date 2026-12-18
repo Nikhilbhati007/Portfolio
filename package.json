@@ -1,17 +1,17 @@
 {
-  "name": "alex-developer-portfolio",
-  "version": "1.0.0",
-  "description": "Premium professional portfolio website with resume, blogs, and contact capabilities.",
+  "name": "nikhil-bhati-portfolio",
+  "version": "2.0.0",
+  "description": "Developer portfolio of Nikhil Bhati — Software Engineering, AI/ML, Backend Development, and Research.",
   "scripts": {
     "start": "npx -y live-server"
   },
   "keywords": [
     "portfolio",
-    "developer",
-    "html5",
-    "css3",
-    "javascript"
+    "nikhil-bhati",
+    "software-engineer",
+    "machine-learning",
+    "backend"
   ],
-  "author": "Alex Rivera",
+  "author": "Nikhil Bhati",
   "license": "ISC"
 }

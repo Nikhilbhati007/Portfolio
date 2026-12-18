@@ -3,61 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nikhil Bhati | B.Tech CSE Student @ IIIT Nagpur. Explore my projects, skills, coding achievements, and contact details.">
-    <meta name="keywords" content="Nikhil Bhati, IIIT Nagpur, B.Tech CSE, Portfolio, Resume, Competitive Programming, Machine Learning, Web Development">
+    <meta name="description" content="Nikhil Bhati — B.Tech CSE student at IIIT Nagpur. Software Engineer, AI/ML Enthusiast, and Problem Solver building intelligent applications and scalable backend systems.">
+    <meta name="keywords" content="Nikhil Bhati, IIIT Nagpur, Software Engineer, AI ML, Backend Development, FastAPI, Python, Machine Learning, Portfolio">
     <meta name="author" content="Nikhil Bhati">
-    
-    <!-- Open Graph / Facebook -->
+    <meta name="theme-color" content="#0b0f19">
+
+    <!-- Open Graph / Social Metadata -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Nikhil Bhati | B.Tech CSE Student at IIIT Nagpur">
-    <meta property="og:description" content="Welcome to my student developer portfolio. Check out my machine learning projects, DSA profile, areas of interest, and reach out for collaboration.">
-    
-    <title>Nikhil Bhati | B.Tech CSE Student & Developer</title>
+    <meta property="og:title" content="Nikhil Bhati | Software Engineer & AI/ML Developer">
+    <meta property="og:description" content="Explore projects in multimodal remote sensing AI, grammatical inference, ML uncertainty modeling, full-stack platforms, and dynamic coding profiles.">
+    <meta property="og:url" content="https://portfolio-nikhilbhati007.vercel.app/">
+    <meta property="og:image" content="https://portfolio-nikhilbhati007.vercel.app/assets/profile.jpg">
+
+    <title>Nikhil Bhati | Software Engineer · AI/ML · Problem Solver</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Core Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Core Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Ambient Glowing Backgrounds -->
-    <div class="ambient-glow glow-1"></div>
-    <div class="ambient-glow glow-2"></div>
-    <div class="ambient-glow glow-3"></div>
+    <!-- Subtle Ambient Background -->
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
 
     <!-- Header Navigation -->
-    <header class="header">
+    <header class="header" id="site-header">
         <div class="nav-container">
-            <a href="#home" class="logo" id="site-logo">
-                <span class="logo-accent">&lt;</span>Nikhil<span class="logo-accent">.Dev /&gt;</span>
+            <a href="#home" class="logo" id="site-logo" aria-label="Nikhil Bhati Home">
+                <img src="assets/logo.svg" alt="" class="logo-mark" width="28" height="28">
+                <span>Nikhil<span class="logo-accent">.dev</span></span>
             </a>
-            
-            <nav class="nav-menu" id="nav-menu">
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
                 <ul class="nav-list">
-                    <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
-                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> Resume</a></li>
-                    <li><a href="#projects" class="nav-link"><i class="fa-solid fa-code"></i> Projects</a></li>
-                    <li><a href="#blogs" class="nav-link"><i class="fa-solid fa-newspaper"></i> Blogs</a></li>
-                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#coding-profiles" class="nav-link">Coding</a></li>
+                    <li><a href="#blogs" class="nav-link">Blogs</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="nav-actions">
-                <!-- Theme Switcher -->
-                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle visual theme">
-                    <i class="fa-solid fa-moon theme-icon-dark"></i>
-                    <i class="fa-solid fa-sun theme-icon-light"></i>
+                <a href="Nikhil_Bhati_SDE_Resume.pdf" download="Nikhil_Bhati_SDE_Resume.pdf" class="btn btn-primary btn-sm nav-resume-btn" id="nav-resume-btn">
+                    <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                    <span>Resume</span>
+                </a>
+
+                <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Switch to light theme" title="Toggle theme">
+                    <i class="fa-solid fa-moon theme-icon-dark" aria-hidden="true"></i>
+                    <i class="fa-solid fa-sun theme-icon-light" aria-hidden="true"></i>
                 </button>
-                
-                <!-- Mobile Menu Button -->
-                <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Open mobile menu">
+
+                <button type="button" class="mobile-menu-btn" id="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
                     <span class="burger-bar"></span>
                     <span class="burger-bar"></span>
                     <span class="burger-bar"></span>
@@ -66,66 +80,83 @@
         </div>
     </header>
 
-    <!-- Main Content Container -->
-    <main>
-        
+    <!-- Main Content -->
+    <main id="main-content">
+
         <!-- Hero Section -->
         <section id="home" class="section hero-section">
             <div class="container hero-container">
                 <div class="hero-content">
                     <div class="hero-badge animate-fade-in">
-                        <span class="pulse-dot"></span> Available for Freelance & Full-time Roles
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        B.Tech CSE · IIIT Nagpur · Software Engineer | AI/ML | Problem Solver
                     </div>
+
                     <h1 class="hero-title animate-slide-up">
                         Hi, I'm <span class="gradient-text">Nikhil Bhati</span>
                     </h1>
+
                     <h2 class="hero-subtitle animate-slide-up">
-                        I am a <span class="typing-text" id="typing-text"></span><span class="typed-cursor">|</span>
+                        I am a <span class="typing-text" id="typing-text">Software Engineer</span><span class="typed-cursor" aria-hidden="true">|</span>
                     </h2>
+
                     <p class="hero-description animate-slide-up-delayed">
-                        B.Tech Computer Science & Engineering student at IIIT Nagpur. Motivated developer interested in Algorithms, Machine Learning, Web Development, and the intersections of Cybersecurity & Technology Policy.
+                        I build intelligent applications and scalable software solutions by combining problem-solving, machine learning, and backend engineering.
                     </p>
-                    
+
                     <div class="hero-actions animate-slide-up-delayed">
-                        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Let's Collaborate</a>
-                        <a href="#about" class="btn btn-secondary"><i class="fa-solid fa-file-arrow-down"></i> View Resume</a>
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-layer-group" aria-hidden="true"></i> View Projects
+                        </a>
+                        <a href="Nikhil_Bhati_SDE_Resume.pdf" download="Nikhil_Bhati_SDE_Resume.pdf" class="btn btn-secondary" id="download-resume-btn">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download Resume
+                        </a>
                     </div>
-                    
-                    <div class="social-links animate-fade-in-delayed">
-                        <a href="https://github.com/Nikhilbhati007" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://linkedin.com/in/nikhil-bhati-b5468032b" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="mailto:nikhilbhati1827ai@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+
+                    <div class="social-links" aria-label="Developer profiles and contact">
+                        <a href="https://github.com/Nikhilbhati007" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" title="GitHub">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/nikhil-bhati-b5468032b/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://leetcode.com/u/NBhati007/" target="_blank" rel="noopener noreferrer" class="social-icon" id="hero-leetcode-link" aria-label="LeetCode" title="LeetCode">
+                            <i class="fa-solid fa-code" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:nikhilbhati1827ai@gmail.com" class="social-icon" aria-label="Email" title="Email">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        </a>
                     </div>
                 </div>
-                
+
                 <div class="hero-visual animate-fade-in">
-                    <!-- Geometric floating vector illustration -->
                     <div class="visual-wrapper">
-                        <div class="tech-stack-circles">
-                            <div class="tech-icon react" title="React.js"><i class="fa-brands fa-react"></i></div>
+                        <div class="tech-stack-circles" aria-hidden="true">
+                            <div class="tech-icon py" title="Python"><i class="fa-brands fa-python"></i></div>
+                            <div class="tech-icon react" title="React"><i class="fa-brands fa-react"></i></div>
                             <div class="tech-icon js" title="JavaScript"><i class="fa-brands fa-js"></i></div>
-                            <div class="tech-icon node" title="Node.js"><i class="fa-brands fa-node-js"></i></div>
-                            <div class="tech-icon css" title="CSS3"><i class="fa-brands fa-css3-alt"></i></div>
+                            <div class="tech-icon node" title="Backend &amp; APIs"><i class="fa-solid fa-server"></i></div>
                         </div>
+
                         <div class="profile-card-glass">
                             <div class="card-header">
-                                <div class="dots-wrapper">
+                                <div class="dots-wrapper" aria-hidden="true">
                                     <span class="dot red"></span>
                                     <span class="dot yellow"></span>
                                     <span class="dot green"></span>
                                 </div>
-                                <span class="card-title">developer.json</span>
+                                <span class="card-title">developer.js</span>
                             </div>
                             <div class="card-body">
-                                <pre><code><span class="keyword">const</span> student = {
+<pre><code><span class="keyword">const</span> engineer <span class="operator">=</span> {
   name: <span class="string">'Nikhil Bhati'</span>,
   college: <span class="string">'IIIT Nagpur'</span>,
-  cgpa: <span class="number">9.05</span>,
-  interests: [
-    <span class="string">'ML'</span>, <span class="string">'Cybersecurity'</span>,
-    <span class="string">'Tech Policy'</span>, <span class="string">'DSA'</span>
+  cgpa: <span class="number">8.5</span>,
+  focus: [
+    <span class="string">'AI / ML'</span>, <span class="string">'Backend'</span>,
+    <span class="string">'Vision'</span>, <span class="string">'DSA'</span>
   ],
-  isCoding: <span class="number">true</span>
+  leetcode: <span class="string" id="hero-code-leetcode">'NBhati007'</span>
 };</code></pre>
                             </div>
                         </div>
@@ -134,148 +165,358 @@
             </div>
         </section>
 
-        <!-- Resume & About Section -->
+        <!-- About Section -->
         <section id="about" class="section about-section">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-subtitle">Biography & Expertise</span>
-                    <h2 class="section-title">My Professional <span class="gradient-text">Resume</span></h2>
+                    <span class="section-subtitle">Overview</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
                     <div class="header-line"></div>
                 </div>
-                
-                <div class="about-grid">
-                    <!-- Column 1: Info, Skills, Stats -->
-                    <div class="about-info-col scroll-reveal">
-                        <div class="glass-card info-card">
-                            <div class="profile-img-container">
-                                <img src="assets/profile.jpg" alt="Profile Photo" class="profile-photo">
+
+                <div class="about-layout scroll-reveal">
+                    <div class="surface-card about-narrative">
+                        <div class="about-profile-row">
+                            <div class="about-photo-wrap">
+                                <img src="assets/profile.jpg" alt="Portrait of Nikhil Bhati, B.Tech CSE student at IIIT Nagpur" class="about-profile-photo" width="112" height="112">
                             </div>
-                            <h3>Who Am I?</h3>
-                            <p>I'm a B.Tech Computer Science & Engineering student at IIIT Nagpur, currently entering my 3rd year. I have a strong foundation in Data Structures & Algorithms, Python, and Web Development.</p>
-                            <p>I am passionate about building impactful technology solutions. I am particularly fascinated by the intersections of cybersecurity, digital governance, geopolitics, and tech policy.</p>
-                            
-                            <div class="personal-details">
-                                <div class="detail-item">
-                                    <span class="detail-label">Location:</span>
-                                    <span class="detail-val">Nagpur, India</span>
-                                </div>
-                                <div class="detail-item">
-                                    <span class="detail-label">Email:</span>
-                                    <span class="detail-val">nikhilbhati1827ai@gmail.com</span>
-                                </div>
-                            </div>
-                            
-                            <div class="resume-download-wrapper">
-                                <a href="assets/Nikhil_Bhati_Resume.pdf" download id="download-resume-btn" class="btn btn-primary"><i class="fa-solid fa-file-pdf"></i> Download Full Resume (PDF)</a>
+                            <div class="about-profile-summary">
+                                <h3>Nikhil Bhati</h3>
+                                <p>B.Tech CSE · IIIT Nagpur · Third Year</p>
+                                <span class="about-cgpa-pill">CGPA: 8.5 / 10.0</span>
                             </div>
                         </div>
-                        
-                        <div class="glass-card skills-card">
-                            <h3>My Tech Toolkit</h3>
-                            
-                            <div class="skills-wrapper">
-                                <div class="skill-category">
-                                    <h4>Languages & Core</h4>
-                                    <div class="skill-tags">
-                                        <span class="skill-tag"><i class="fa-brands fa-python"></i> Python (ML Libraries)</span>
-                                        <span class="skill-tag"><i class="fa-solid fa-code"></i> C / C++</span>
-                                        <span class="skill-tag"><i class="fa-solid fa-diagram-project"></i> Data Structures & Algos</span>
+                        <p class="about-lead">
+                            I am a third-year <strong>B.Tech Computer Science and Engineering</strong> student at the <strong>Indian Institute of Information Technology (IIIT), Nagpur</strong>, with a strong focus on Software Engineering, Artificial Intelligence &amp; Machine Learning, and Backend Development.
+                        </p>
+                        <p>
+                            I enjoy breaking down algorithmic problems and translating ideas into reliable, end-to-end software systems—from data preprocessing and model evaluation to REST APIs and full-stack web applications. I am particularly drawn to research-oriented engineering problems in computer vision, geospatial AI, and applied machine learning.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="surface-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>AI &amp; ML Engineering</h3>
+                                <p>Building end-to-end ML pipelines, computer vision tools, and uncertainty-aware models.</p>
+                            </div>
+                        </div>
+                        <div class="surface-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Backend Systems</h3>
+                                <p>Designing clean REST APIs, database schemas, and service architectures with Python &amp; SQL.</p>
+                            </div>
+                        </div>
+                        <div class="surface-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Research &amp; Innovation</h3>
+                                <p>Exploring multimodal remote sensing, grammatical inference, and verifiable AI workflows.</p>
+                            </div>
+                        </div>
+                        <div class="surface-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Problem Solving</h3>
+                                <p>Consistent practice in data structures, algorithms, and competitive programming.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Technical Stack</span>
+                    <h2 class="section-title">Skills &amp; <span class="gradient-text">Foundations</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid scroll-reveal">
+                    <div class="surface-card skill-category-card">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><i class="fa-solid fa-terminal" aria-hidden="true"></i></span>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li class="skill-badge">Python</li>
+                            <li class="skill-badge">C++</li>
+                            <li class="skill-badge">JavaScript</li>
+                        </ul>
+                    </div>
+
+                    <div class="surface-card skill-category-card">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><i class="fa-solid fa-sitemap" aria-hidden="true"></i></span>
+                            <h3>CS Fundamentals</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li class="skill-badge">Data Structures &amp; Algorithms</li>
+                            <li class="skill-badge">Object-Oriented Programming</li>
+                            <li class="skill-badge">DBMS</li>
+                            <li class="skill-badge">Operating Systems</li>
+                            <li class="skill-badge">Computer Networks</li>
+                        </ul>
+                    </div>
+
+                    <div class="surface-card skill-category-card">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+                            <h3>Backend Development</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li class="skill-badge">Python Backend Development</li>
+                            <li class="skill-badge">FastAPI</li>
+                            <li class="skill-badge">Django</li>
+                            <li class="skill-badge">REST APIs</li>
+                            <li class="skill-badge">SQL</li>
+                        </ul>
+                    </div>
+
+                    <div class="surface-card skill-category-card">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+                            <h3>Machine Learning &amp; AI</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li class="skill-badge">NumPy</li>
+                            <li class="skill-badge">Pandas</li>
+                            <li class="skill-badge">Scikit-learn</li>
+                            <li class="skill-badge">Machine Learning</li>
+                            <li class="skill-badge">Exploratory Data Analysis</li>
+                            <li class="skill-badge">Statistics &amp; Probability</li>
+                            <li class="skill-badge">Generative AI Fundamentals</li>
+                        </ul>
+                    </div>
+
+                    <div class="surface-card skill-category-card">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                            <h3>Web Development</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li class="skill-badge">HTML</li>
+                            <li class="skill-badge">CSS</li>
+                            <li class="skill-badge">JavaScript</li>
+                            <li class="skill-badge">React</li>
+                            <li class="skill-badge">Tailwind CSS</li>
+                        </ul>
+                    </div>
+
+                    <div class="surface-card skill-category-card">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><i class="fa-solid fa-toolbox" aria-hidden="true"></i></span>
+                            <h3>Tools &amp; Platforms</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li class="skill-badge">Git</li>
+                            <li class="skill-badge">GitHub</li>
+                            <li class="skill-badge">Jupyter Notebook</li>
+                            <li class="skill-badge">Google Colab</li>
+                            <li class="skill-badge">VS Code</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Achievements Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Track Record</span>
+                    <h2 class="section-title">Experience &amp; <span class="gradient-text">Achievements</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="experience-columns scroll-reveal">
+                    <!-- Engineering & Project Experience -->
+                    <div class="experience-group">
+                        <div class="group-heading">
+                            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                            <h3>Engineering &amp; Project Experience</h3>
+                        </div>
+
+                        <div class="timeline">
+                            <div class="timeline-item active-timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2026</div>
+                                <div class="timeline-box surface-card">
+                                    <h4 class="timeline-title">YCA PACE — Cricket Academy Management Platform</h4>
+                                    <p class="timeline-subtitle">Full-Stack Web Platform · Yadav Cricket Academy, Nagpur</p>
+                                    <p class="timeline-desc">
+                                        Built and deployed a production full-stack platform with role-based portals (Public Admissions, Admin, Coach, Parent), performance tracking, and fee reminders.
+                                    </p>
+                                    <div class="timeline-expandable" id="exp-yca-details">
+                                        <ul class="timeline-details-list">
+                                            <li>Implemented with Next.js 16 (App Router), React 19, TypeScript, and Tailwind CSS.</li>
+                                            <li>Designed a 9-table PostgreSQL schema in Supabase with Row-Level Security (RLS) policies for role-based access control.</li>
+                                        </ul>
                                     </div>
-                                </div>
-                                
-                                <div class="skill-category">
-                                    <h4>Web & Dev Ops</h4>
-                                    <div class="skill-tags">
-                                        <span class="skill-tag"><i class="fa-brands fa-js"></i> HTML / CSS / JS</span>
-                                        <span class="skill-tag"><i class="fa-brands fa-react"></i> React / NextJS</span>
-                                        <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
-                                        <span class="skill-tag"><i class="fa-solid fa-cloud"></i> Cloud Computing</span>
-                                    </div>
-                                </div>
-                                
-                                <div class="skill-category">
-                                    <h4>Advanced Fields</h4>
-                                    <div class="skill-tags">
-                                        <span class="skill-tag"><i class="fa-solid fa-brain"></i> Machine Learning</span>
-                                        <span class="skill-tag"><i class="fa-solid fa-shield-halved"></i> Cybersecurity</span>
-                                        <span class="skill-tag"><i class="fa-solid fa-cubes"></i> Blockchain</span>
-                                        <span class="skill-tag"><i class="fa-solid fa-robot"></i> LLM Workflows (AI Tools)</span>
-                                    </div>
+                                    <button type="button" class="btn-text-toggle" aria-expanded="false" aria-controls="exp-yca-details">
+                                        Show Details <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                                    </button>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    
-                    <!-- Column 2: Timeline (Work & Education) -->
-                    <div class="about-timeline-col scroll-reveal">
-                        <div class="timeline-tabs">
-                            <button class="tab-btn active" data-tab="experience"><i class="fa-solid fa-trophy"></i> Contests & Awards</button>
-                            <button class="tab-btn" data-tab="education"><i class="fa-solid fa-graduation-cap"></i> Education</button>
+
+                    <!-- Competitions & Achievements -->
+                    <div class="experience-group">
+                        <div class="group-heading">
+                            <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+                            <h3>Competitions &amp; Achievements</h3>
                         </div>
-                        
-                        <!-- Experience/Contests Content -->
-                        <div class="timeline-content active" id="experience">
-                            <div class="timeline">
-                                <div class="timeline-item active-timeline-item" id="exp-lead">
-                                    <div class="timeline-dot"></div>
-                                    <div class="timeline-date">2025 - 2026</div>
-                                    <div class="timeline-box glass-card">
-                                        <h4 class="timeline-title">India Innovates Challenge</h4>
-                                        <h5 class="timeline-company">National Innovation Challenge</h5>
-                                        <p class="timeline-desc">Secured a position in the Top 5 Teams in India, ranking 5th out of over 200+ teams in Round 1. Shortlisted for the national finals in Round 2.</p>
-                                        <div class="timeline-expandable">
-                                            <ul class="timeline-details-list">
-                                                <li>Created and pitched high-level software prototypes addressing user problems.</li>
-                                                <li>Recognized for creative problem-solving and rapid design execution at a national level.</li>
-                                                <li>Collaborated on building hardware/software integration modules.</li>
-                                            </ul>
-                                        </div>
-                                        <button class="btn-text-toggle" aria-expanded="false">Show More <i class="fa-solid fa-chevron-down"></i></button>
+
+                        <div class="timeline">
+                            <div class="timeline-item active-timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2026</div>
+                                <div class="timeline-box surface-card">
+                                    <h4 class="timeline-title">India Innovates</h4>
+                                    <p class="timeline-subtitle">Team Lead · 4th Place Nationally</p>
+                                    <p class="timeline-desc">
+                                        Led the team to 4th place nationally after qualifying through three competitive rounds.
+                                    </p>
+                                    <div class="timeline-expandable" id="ach-india-innovates">
+                                        <ul class="timeline-details-list">
+                                            <li>Qualified through three rounds (ranked Top 5 among 200+ teams in Round 1) to finish 4th nationally.</li>
+                                            <li>Built and pitched functional software prototypes under national evaluation.</li>
+                                        </ul>
                                     </div>
+                                    <button type="button" class="btn-text-toggle" aria-expanded="false" aria-controls="ach-india-innovates">
+                                        Show Details <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                                    </button>
                                 </div>
-                                
-                                <div class="timeline-item" id="exp-senior">
-                                    <div class="timeline-dot"></div>
-                                    <div class="timeline-date">Ongoing</div>
-                                    <div class="timeline-box glass-card">
-                                        <h4 class="timeline-title">Competitive Programming Profile</h4>
-                                        <h5 class="timeline-company">CodeChef, LeetCode, GFG</h5>
-                                        <p class="timeline-desc">Active solver focusing on data structures, graph search routines, and algorithmic efficiency.</p>
-                                        <div class="timeline-expandable">
-                                            <ul class="timeline-details-list">
-                                                <li><strong>LeetCode</strong>: Solved 250+ algorithmic problems spanning arrays, dynamic programming, trees, and greedy methodologies.</li>
-                                                <li><strong>GeeksforGeeks</strong>: Solved 150+ practice problems centered on key computer science fundamentals.</li>
-                                                <li><strong>CodeChef</strong>: 2-Star rated, demonstrating consistent, speed-tested performance in live timed rounds.</li>
-                                            </ul>
-                                        </div>
-                                        <button class="btn-text-toggle" aria-expanded="false">Show More <i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2026</div>
+                                <div class="timeline-box surface-card">
+                                    <h4 class="timeline-title">Economic Times AI Hackathon 2.0</h4>
+                                    <p class="timeline-subtitle">Top 10 Finish · Team ML Contributor</p>
+                                    <p class="timeline-desc">
+                                        Qualified through Round 2 and achieved a Top 10 finish as the team ML contributor.
+                                    </p>
+                                    <div class="timeline-expandable" id="ach-et-ai">
+                                        <ul class="timeline-details-list">
+                                            <li>Contributed machine learning forecasting and pollution-intelligence modeling for Urban AQI Intelligence (City AQI).</li>
+                                        </ul>
                                     </div>
+                                    <button type="button" class="btn-text-toggle" aria-expanded="false" aria-controls="ach-et-ai">
+                                        Show Details <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2026</div>
+                                <div class="timeline-box surface-card">
+                                    <h4 class="timeline-title">Smart India Hackathon (SIH) 2026</h4>
+                                    <p class="timeline-subtitle">Team Lead · Cleared Internal Round 2</p>
+                                    <p class="timeline-desc">
+                                        Led the team through internal Round 2 selection with SatQuery AI (Problem Statement SIH26167 — ISRO).
+                                    </p>
+                                    <div class="timeline-expandable" id="ach-sih">
+                                        <ul class="timeline-details-list">
+                                            <li>Developed satellite-image processing components for Sentinel-2 / GeoTIFF data, vision-language queries, and Siamese U-Net change detection.</li>
+                                        </ul>
+                                    </div>
+                                    <button type="button" class="btn-text-toggle" aria-expanded="false" aria-controls="ach-sih">
+                                        Show Details <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Ongoing</div>
+                                <div class="timeline-box surface-card">
+                                    <h4 class="timeline-title">Competitive Programming &amp; Leadership</h4>
+                                    <p class="timeline-subtitle">LeetCode Knight · CodeChef 2-Star · GfG 160 Days</p>
+                                    <p class="timeline-desc">
+                                        Consistent problem-solving across LeetCode, CodeChef, and GeeksforGeeks alongside event leadership at IIIT Nagpur.
+                                    </p>
+                                    <div class="timeline-expandable" id="ach-cp">
+                                        <ul class="timeline-details-list">
+                                            <li>LeetCode Knight with live rating and solved counts fetched dynamically in the Coding Profiles section below.</li>
+                                            <li>CodeChef 2-Star rated; completed GeeksforGeeks 160 Days of Problem Solving.</li>
+                                            <li>Event Lead / Co-Lead for multiple college events.</li>
+                                        </ul>
+                                    </div>
+                                    <button type="button" class="btn-text-toggle" aria-expanded="false" aria-controls="ach-cp">
+                                        Show Details <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                                    </button>
                                 </div>
                             </div>
                         </div>
-                        
-                        <!-- Education Content -->
-                        <div class="timeline-content" id="education">
-                            <div class="timeline">
-                                <div class="timeline-item" id="edu-masters">
-                                    <div class="timeline-dot"></div>
-                                    <div class="timeline-date">2024 - 2028</div>
-                                    <div class="timeline-box glass-card">
-                                        <h4 class="timeline-title">B.Tech in Computer Science & Engineering</h4>
-                                        <h5 class="timeline-company">Indian Institute of Information Technology (IIIT), Nagpur</h5>
-                                        <p class="timeline-desc">Currently in the 3rd year of undergraduate studies. Maintaining a strong academic performance with a current CGPA of 9.05 / 10.0.</p>
-                                        <div class="timeline-expandable">
-                                            <ul class="timeline-details-list">
-                                                <li>Deep focus in Data Structures & Algorithms, Systems Programming, and Web Development.</li>
-                                                <li>Actively exploring advanced tracks in Machine Learning, Cloud architectures, and Cybersecurity.</li>
-                                                <li>Participant in interdisciplinary academic panels and hackathons.</li>
-                                            </ul>
-                                        </div>
-                                        <button class="btn-text-toggle" aria-expanded="false">Show More <i class="fa-solid fa-chevron-down"></i></button>
-                                    </div>
-                                </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Academic Background</span>
+                    <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="education-wrapper scroll-reveal">
+                    <article class="surface-card education-primary-card">
+                        <div class="edu-header">
+                            <div class="edu-title-block">
+                                <span class="edu-badge">2024 – 2028 · Third Year</span>
+                                <h3>Indian Institute of Information Technology, Nagpur</h3>
+                                <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+                            </div>
+                            <div class="edu-cgpa-box">
+                                <span class="cgpa-label">Current CGPA</span>
+                                <span class="cgpa-value">8.5 <span class="cgpa-scale">/ 10.0</span></span>
                             </div>
                         </div>
+
+                        <div class="edu-coursework">
+                            <span class="coursework-label">Relevant Coursework:</span>
+                            <div class="coursework-tags">
+                                <span class="course-tag">Data Structures &amp; Algorithms</span>
+                                <span class="course-tag">Object-Oriented Programming</span>
+                                <span class="course-tag">DBMS</span>
+                                <span class="course-tag">Operating Systems</span>
+                                <span class="course-tag">Computer Networks</span>
+                                <span class="course-tag">Theory of Computation</span>
+                                <span class="course-tag">Machine Learning</span>
+                                <span class="course-tag">Probability &amp; Statistics</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="education-secondary-grid">
+                        <article class="surface-card edu-sub-card">
+                            <div class="edu-sub-top">
+                                <span class="edu-sub-year">2024</span>
+                                <span class="edu-sub-score">90%</span>
+                            </div>
+                            <h4>Senior Secondary (Class XII)</h4>
+                            <p>Class XII Board Examination</p>
+                        </article>
+                        <article class="surface-card edu-sub-card">
+                            <div class="edu-sub-top">
+                                <span class="edu-sub-year">2022</span>
+                                <span class="edu-sub-score">94%</span>
+                            </div>
+                            <h4>Secondary (Class X)</h4>
+                            <p>Class X Board Examination</p>
+                        </article>
                     </div>
                 </div>
             </div>
@@ -285,89 +526,113 @@
         <section id="projects" class="section projects-section">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-subtitle">Showcase Portfolio</span>
+                    <span class="section-subtitle">Selected Engineering Work</span>
                     <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
                     <div class="header-line"></div>
                 </div>
-                
-                <!-- Project Filter Navigation -->
-                <div class="project-filters scroll-reveal">
-                    <button class="filter-btn active" data-filter="all">All Projects</button>
-                    <button class="filter-btn" data-filter="webapp">Web & AI</button>
-                    <button class="filter-btn" data-filter="api">Cloud & APIs</button>
-                    <button class="filter-btn" data-filter="design">DSA Coding</button>
+
+                <!-- Project Category Filters -->
+                <div class="project-filters scroll-reveal" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+                    <button type="button" class="filter-btn" data-filter="ai-ml">AI / ML</button>
+                    <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+                    <button type="button" class="filter-btn" data-filter="backend">Backend / APIs</button>
+                    <button type="button" class="filter-btn" data-filter="research">Research / Innovation</button>
                 </div>
-                
-                <!-- Projects Grid Container -->
-                <div class="projects-grid scroll-reveal" id="projects-grid">
-                    
-                    <!-- Project 1 -->
-                    <article class="project-card glass-card" data-category="webapp">
-                        <div class="project-img-wrapper">
-                            <div class="project-placeholder-img gradient-bg-1">
-                                <i class="fa-solid fa-music"></i>
+
+                <!-- Featured Projects Grid (populated from data.js with clean DOM rendering) -->
+                <div class="projects-grid scroll-reveal" id="projects-grid"></div>
+
+                <!-- Additional Projects -->
+                <div class="additional-projects-block scroll-reveal" id="additional-projects-block">
+                    <div class="additional-header">
+                        <h3>Additional Projects</h3>
+                        <p>Additional hackathon prototypes, mobile builds, and full-stack applications.</p>
+                    </div>
+                    <div class="additional-projects-grid" id="additional-projects-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Coding Profiles Section -->
+        <section id="coding-profiles" class="section coding-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Live Engineering Telemetry</span>
+                    <h2 class="section-title">Coding <span class="gradient-text">Profiles</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="coding-dashboard scroll-reveal">
+                    <!-- GitHub Card -->
+                    <article class="surface-card coding-card coding-card-wide" id="github-profile-card">
+                        <div class="coding-card-header">
+                            <div class="coding-platform">
+                                <span class="platform-icon github-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3>GitHub</h3>
+                                    <span class="platform-handle">@Nikhilbhati007</span>
+                                </div>
                             </div>
-                            <span class="project-category">Web App & AI</span>
+                            <div class="coding-header-actions">
+                                <button type="button" class="btn-icon-subtle" id="refresh-coding-stats" aria-label="Refresh coding profile data" title="Refresh cached stats">
+                                    <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+                                </button>
+                                <a href="https://github.com/Nikhilbhati007" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                    Profile <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
                         </div>
-                        <div class="project-card-body">
-                            <h3 class="project-card-title">Moodify Music Player</h3>
-                            <p class="project-card-excerpt">An AI-powered mood-based music recommender that scans facial expressions via webcam to curate personalized audio playlists.</p>
-                            <div class="project-tags">
-                                <span class="project-tag-badge">Python</span>
-                                <span class="project-tag-badge">OpenCV</span>
-                                <span class="project-tag-badge">Emotion AI</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="btn btn-secondary btn-sm read-project-btn" data-id="1">Details</button>
-                                <a href="https://github.com/Nikhilbhati007" target="_blank" class="project-action-link" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+
+                        <div class="coding-card-body" id="github-stats-body">
+                            <div class="skeleton-grid">
+                                <div class="skeleton-box"></div>
+                                <div class="skeleton-box"></div>
+                                <div class="skeleton-box"></div>
+                                <div class="skeleton-box"></div>
                             </div>
                         </div>
                     </article>
-                    
-                    <!-- Project 2 -->
-                    <article class="project-card glass-card" data-category="api">
-                        <div class="project-img-wrapper">
-                            <div class="project-placeholder-img gradient-bg-2">
-                                <i class="fa-solid fa-people-roof"></i>
+
+                    <!-- LeetCode Card -->
+                    <article class="surface-card coding-card" id="leetcode-profile-card">
+                        <div class="coding-card-header">
+                            <div class="coding-platform">
+                                <span class="platform-icon leetcode-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3>LeetCode</h3>
+                                    <span class="platform-handle" id="leetcode-handle-label">NBhati007</span>
+                                </div>
                             </div>
-                            <span class="project-category">Cloud & APIs</span>
+                            <a href="https://leetcode.com/u/NBhati007/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="leetcode-profile-link">
+                                Profile <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
                         </div>
-                        <div class="project-card-body">
-                            <h3 class="project-card-title">AI Booth Management</h3>
-                            <p class="project-card-excerpt">A smart corporate booth dashboard that automates lead capture, schedules follow-ups, and conducts LLM query routing.</p>
-                            <div class="project-tags">
-                                <span class="project-tag-badge">LLM / NLP</span>
-                                <span class="project-tag-badge">NodeJS</span>
-                                <span class="project-tag-badge">Cloud Deploy</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="btn btn-secondary btn-sm read-project-btn" data-id="2">Details</button>
-                                <a href="https://github.com/Nikhilbhati007" target="_blank" class="project-action-link" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+
+                        <div class="coding-card-body" id="leetcode-stats-body">
+                            <div class="skeleton-grid">
+                                <div class="skeleton-box"></div>
+                                <div class="skeleton-box"></div>
                             </div>
                         </div>
                     </article>
-                    
-                    <!-- Project 3 -->
-                    <article class="project-card glass-card" data-category="design">
-                        <div class="project-img-wrapper">
-                            <div class="project-placeholder-img gradient-bg-3">
-                                <i class="fa-solid fa-code"></i>
+
+                    <!-- CodeChef Card -->
+                    <article class="surface-card coding-card" id="codechef-profile-card">
+                        <div class="coding-card-header">
+                            <div class="coding-platform">
+                                <span class="platform-icon codechef-icon"><i class="fa-solid fa-terminal" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3>CodeChef</h3>
+                                    <span class="platform-handle" id="codechef-handle-label">iamnikhil_1827</span>
+                                </div>
                             </div>
-                            <span class="project-category">DSA Coding</span>
+                            <a href="https://www.codechef.com/users/iamnikhil_1827" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="codechef-profile-link">
+                                Profile <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
                         </div>
-                        <div class="project-card-body">
-                            <h3 class="project-card-title">DSA & Problem Solving</h3>
-                            <p class="project-card-excerpt">Continuous algorithm study sheets showcasing solutions to 250+ LeetCode matrices and 150+ GeeksforGeeks problems.</p>
-                            <div class="project-tags">
-                                <span class="project-tag-badge">C++</span>
-                                <span class="project-tag-badge">Algorithms</span>
-                                <span class="project-tag-badge">Data Structures</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="btn btn-secondary btn-sm read-project-btn" data-id="3">Details</button>
-                                <a href="https://github.com/Nikhilbhati007" target="_blank" class="project-action-link" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
+
+                        <div class="coding-card-body" id="codechef-stats-body"></div>
                     </article>
                 </div>
             </div>
@@ -377,79 +642,13 @@
         <section id="blogs" class="section blogs-section">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-subtitle">Tech Insights & Tutorials</span>
-                    <h2 class="section-title">My Recent <span class="gradient-text">Blogs</span></h2>
+                    <span class="section-subtitle">Technical Writing</span>
+                    <h2 class="section-title">Blogs &amp; <span class="gradient-text">Notes</span></h2>
                     <div class="header-line"></div>
                 </div>
-                
-                <!-- Blog Filter Navigation -->
-                <div class="blog-filters scroll-reveal">
-                    <button class="filter-btn active" data-filter="all">All Posts</button>
-                    <button class="filter-btn" data-filter="frontend">Frontend</button>
-                    <button class="filter-btn" data-filter="backend">Backend</button>
-                    <button class="filter-btn" data-filter="career">Design & Careers</button>
-                </div>
-                
-                <!-- Blog Grid Container -->
-                <div class="blog-grid scroll-reveal" id="blog-grid">
-                    <!-- Dynamic rendering done via JavaScript. Default cards inserted for fallback/crawler bots. -->
-                    
-                    <!-- Card 1 -->
-                    <article class="blog-card glass-card" data-category="frontend">
-                        <div class="blog-img-wrapper">
-                            <div class="blog-placeholder-img gradient-bg-1">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-                            <span class="blog-category">Frontend</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="fa-regular fa-calendar"></i> May 24, 2026</span>
-                                <span><i class="fa-regular fa-clock"></i> 5 min read</span>
-                            </div>
-                            <h3 class="blog-card-title">Mastering CSS Container Queries</h3>
-                            <p class="blog-card-excerpt">A complete guide to designing container-relative layout elements without breaking page margins or relying on viewport queries.</p>
-                            <button class="btn-link read-blog-btn" data-id="1">Read Article <i class="fa-solid fa-arrow-right"></i></button>
-                        </div>
-                    </article>
-                    
-                    <!-- Card 2 -->
-                    <article class="blog-card glass-card" data-category="backend">
-                        <div class="blog-img-wrapper">
-                            <div class="blog-placeholder-img gradient-bg-2">
-                                <i class="fa-solid fa-server"></i>
-                            </div>
-                            <span class="blog-category">Backend</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="fa-regular fa-calendar"></i> April 12, 2026</span>
-                                <span><i class="fa-regular fa-clock"></i> 8 min read</span>
-                            </div>
-                            <h3 class="blog-card-title">Building Scalable Web Sockets</h3>
-                            <p class="blog-card-excerpt">How to orchestrate multiple real-time WebSocket servers handling user channels with Redis adapters and sticky session servers.</p>
-                            <button class="btn-link read-blog-btn" data-id="2">Read Article <i class="fa-solid fa-arrow-right"></i></button>
-                        </div>
-                    </article>
-                    
-                    <!-- Card 3 -->
-                    <article class="blog-card glass-card" data-category="career">
-                        <div class="blog-img-wrapper">
-                            <div class="blog-placeholder-img gradient-bg-3">
-                                <i class="fa-solid fa-palette"></i>
-                            </div>
-                            <span class="blog-category">Design & Careers</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="fa-regular fa-calendar"></i> March 20, 2026</span>
-                                <span><i class="fa-regular fa-clock"></i> 6 min read</span>
-                            </div>
-                            <h3 class="blog-card-title">Designing for Devs: Dark Theme Aesthetics</h3>
-                            <p class="blog-card-excerpt">Understand the physics of light emission and design choices required to craft accessible, appealing, and low-contrast dark UIs.</p>
-                            <button class="btn-link read-blog-btn" data-id="3">Read Article <i class="fa-solid fa-arrow-right"></i></button>
-                        </div>
-                    </article>
+
+                <div class="blog-container scroll-reveal" id="blog-container">
+                    <!-- Rendered dynamically from data.js; displays a clean empty state when no posts exist -->
                 </div>
             </div>
         </section>
@@ -462,95 +661,101 @@
                     <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
                     <div class="header-line"></div>
                 </div>
-                
-                <div class="contact-grid">
-                    <!-- Column 1: Details -->
-                    <div class="contact-info-col scroll-reveal">
-                        <div class="glass-card contact-card">
-                            <h3>Contact Information</h3>
-                            <p>Have an interesting project, job opportunity, or just want to chat about engineering? Feel free to reach out. I try to respond within 24 hours.</p>
-                            
-                            <div class="contact-details-list">
-                                <div class="contact-detail-item">
-                                    <div class="contact-icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
-                                    <div class="contact-detail-text">
-                                        <span class="contact-label">Email Me</span>
-                                        <a href="mailto:nikhilbhati1827ai@gmail.com" class="contact-value">nikhilbhati1827ai@gmail.com</a>
-                                    </div>
-                                </div>
-                                
-                                <div class="contact-detail-item">
-                                    <div class="contact-icon-wrapper"><i class="fa-brands fa-linkedin-in"></i></div>
-                                    <div class="contact-detail-text">
-                                        <span class="contact-label">LinkedIn</span>
-                                        <a href="https://linkedin.com/in/nikhil-bhati-b5468032b" target="_blank" class="contact-value">nikhil-bhati-b5468032b</a>
-                                    </div>
-                                </div>
-                                
-                                <div class="contact-detail-item">
-                                    <div class="contact-icon-wrapper"><i class="fa-solid fa-location-dot"></i></div>
-                                    <div class="contact-detail-text">
-                                        <span class="contact-label">Location</span>
-                                        <span class="contact-value">Nagpur, India</span>
-                                    </div>
+
+                <div class="contact-grid scroll-reveal">
+                    <div class="surface-card contact-card">
+                        <h3>Contact Information</h3>
+                        <p>
+                            Open to software engineering, AI/ML, and backend engineering internships, research collaborations, and project discussions.
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="contact-icon-wrapper"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                                <div class="contact-detail-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:nikhilbhati1827ai@gmail.com" class="contact-value">nikhilbhati1827ai@gmail.com</a>
                                 </div>
                             </div>
-                            
-                            <div class="availability-status">
-                                <span class="status-marker green"></span>
-                                <div class="status-text">
-                                    <strong>Current Status:</strong> Active & taking on new projects
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon-wrapper"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></div>
+                                <div class="contact-detail-text">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/nikhil-bhati-b5468032b/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/nikhil-bhati-b5468032b</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon-wrapper"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+                                <div class="contact-detail-text">
+                                    <span class="contact-label">GitHub</span>
+                                    <a href="https://github.com/Nikhilbhati007" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/Nikhilbhati007</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon-wrapper"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+                                <div class="contact-detail-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Nagpur / Delhi, India</span>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    
-                    <!-- Column 2: Form -->
-                    <div class="contact-form-col scroll-reveal">
-                        <form class="glass-card contact-form" id="contact-form" novalidate>
-                            <h3>Send a Message</h3>
-                            
-                            <div class="form-row">
-                                <div class="input-group">
-                                    <input type="text" id="contact-name" name="name" required placeholder=" ">
-                                    <label for="contact-name">Your Name</label>
-                                    <span class="error-msg" id="name-error">Please enter your name.</span>
-                                </div>
-                                
-                                <div class="input-group">
-                                    <input type="email" id="contact-email" name="email" required placeholder=" ">
-                                    <label for="contact-email">Email Address</label>
-                                    <span class="error-msg" id="email-error">Please enter a valid email.</span>
-                                </div>
-                            </div>
-                            
-                            <div class="input-group">
-                                <input type="text" id="contact-subject" name="subject" required placeholder=" ">
-                                <label for="contact-subject">Subject</label>
-                                <span class="error-msg" id="subject-error">Please enter a subject.</span>
-                            </div>
-                            
-                            <div class="input-group">
-                                <textarea id="contact-message" name="message" required placeholder=" " rows="5"></textarea>
-                                <label for="contact-message">Your Message</label>
-                                <span class="error-msg" id="message-error">Please enter your message.</span>
-                            </div>
-                            
-                            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
-                                <span class="btn-text">Send Message <i class="fa-solid fa-paper-plane"></i></span>
-                                <span class="spinner hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Sending...</span>
+
+                        <div class="copy-email-bar">
+                            <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">
+                                <i class="fa-regular fa-copy" aria-hidden="true"></i> Copy Email Address
                             </button>
-                            
-                            <!-- Form Success / Fail Alert -->
-                            <div class="form-feedback hidden" id="form-feedback">
-                                <div class="feedback-icon"><i class="fa-solid fa-circle-check"></i></div>
-                                <div class="feedback-text">
-                                    <h4>Thank you!</h4>
-                                    <p>Your message has been sent successfully. I will get in touch soon.</p>
-                                </div>
-                            </div>
-                        </form>
+                            <span class="copy-status" id="copy-email-status" aria-live="polite"></span>
+                        </div>
                     </div>
+
+                    <form class="surface-card contact-form" id="contact-form" novalidate>
+                        <h3>Send a Message</h3>
+
+                        <!-- Honeypot anti-spam field -->
+                        <div class="honeypot-field" aria-hidden="true">
+                            <label for="contact-company">Leave this field empty</label>
+                            <input type="text" id="contact-company" name="company" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="contact-name" class="field-label">Name</label>
+                                <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Your name">
+                                <span class="error-msg" id="name-error">Please enter your name.</span>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="contact-email" class="field-label">Email</label>
+                                <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="you@example.com">
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="contact-subject" class="field-label">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" required placeholder="Internship, research, or project inquiry">
+                            <span class="error-msg" id="subject-error">Please enter a subject.</span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="contact-message" class="field-label">Message <span class="label-hint">(min 10 characters)</span></label>
+                            <textarea id="contact-message" name="message" required rows="5" placeholder="Write your message here..."></textarea>
+                            <span class="error-msg" id="message-error">Please enter a message of at least 10 characters.</span>
+                        </div>
+
+                        <div class="form-actions-row">
+                            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                                <span class="btn-text">Send Message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span>
+                                <span class="spinner hidden"><i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i> Sending...</span>
+                            </button>
+                            <span class="form-method-note" id="form-method-note"></span>
+                        </div>
+
+                        <div class="form-feedback hidden" id="form-feedback" role="status" aria-live="polite"></div>
+                    </form>
                 </div>
             </div>
         </section>
@@ -561,49 +766,53 @@
     <footer class="footer">
         <div class="container footer-container">
             <div class="footer-brand">
-                <a href="#home" class="logo">&lt;Nikhil<span class="logo-accent">.Dev /&gt;</span></a>
-                <p>B.Tech CSE student building intelligent, data-driven applications. Focused on engineering, code quality, and policy analytics.</p>
+                <a href="#home" class="logo">
+                    <img src="assets/logo.svg" alt="" class="logo-mark" width="24" height="24">
+                    <span>Nikhil <span class="logo-accent">Bhati</span></span>
+                </a>
+                <p>B.Tech CSE at IIIT Nagpur · Software Engineering, AI/ML, and Backend Systems.</p>
             </div>
-            
+
             <div class="footer-links">
-                <h4>Quick Navigation</h4>
+                <h4>Navigation</h4>
                 <ul>
                     <li><a href="#home">Home</a></li>
-                    <li><a href="#about">Resume</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
-                    <li><a href="#blogs">Blogs</a></li>
+                    <li><a href="#coding-profiles">Coding Profiles</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
-            
+
             <div class="footer-socials">
-                <h4>Connect Socially</h4>
+                <h4>Connect</h4>
                 <div class="footer-social-icons">
-                    <a href="https://github.com/Nikhilbhati007" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://linkedin.com/in/nikhil-bhati-b5468032b" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="mailto:nikhilbhati1827ai@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://github.com/Nikhilbhati007" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                    <a href="https://www.linkedin.com/in/nikhil-bhati-b5468032b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                    <a href="https://leetcode.com/u/NBhati007/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><i class="fa-solid fa-code" aria-hidden="true"></i></a>
+                    <a href="mailto:nikhilbhati1827ai@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
-        
+
         <div class="footer-bottom">
-            <p>&copy; <span id="current-year">2026</span> Nikhil Bhati. All Rights Reserved. Built with HTML, CSS, and Vanilla JS.</p>
+            <p>&copy; <span id="current-year">2026</span> Nikhil Bhati. All Rights Reserved.</p>
         </div>
     </footer>
 
-    <!-- Blog Article Modal Popup -->
-    <div class="modal-backdrop hidden" id="blog-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <div class="modal-container glass-card">
-            <button class="modal-close-btn" id="modal-close" aria-label="Close article modal">
-                <i class="fa-solid fa-xmark"></i>
+    <!-- Project / Article Detail Modal -->
+    <div class="modal-backdrop hidden" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+        <div class="modal-container surface-card">
+            <button type="button" class="modal-close-btn" id="modal-close" aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
             </button>
-            <div class="modal-body" id="modal-content">
-                <!-- Content injected dynamically via javascript -->
-            </div>
+            <div class="modal-body" id="modal-content"></div>
         </div>
     </div>
 
-    <!-- Script File -->
+    <!-- Modular Data & Scripts -->
+    <script src="data.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
