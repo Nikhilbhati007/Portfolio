@@ -144,6 +144,26 @@ window.PORTFOLIO_DATA = {
             techStack: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS', 'Supabase'],
             repoUrl: 'https://github.com/Nikhilbhati007/YCA',
             liveUrl: 'https://yca-two.vercel.app'
+        },
+        {
+            id: 'kane-ai',
+            title: 'Kane AI',
+            subtitle: 'Voice & Text Controlled Windows Desktop AI Agent',
+            context: 'AI Agent · Gemini · Desktop OS',
+            icon: 'fa-solid fa-robot',
+            toneClass: 'banner-tone-1',
+            categories: ['ai-ml', 'backend'],
+            categoryLabels: ['AI / ML', 'Backend / APIs'],
+            shortDescription: 'Voice- and text-controlled personal desktop AI agent using Google Gemini tool calling to operate files, apps, web search, and Windows workflows.',
+            problem: 'Bridges natural-language commands and local OS execution with tiered permission checks and a kill switch rather than unrestricted shell access.',
+            features: [
+                'Separates LLM reasoning (Google Gemini tool-calling) from local Python execution across file management, app launching, web search (DuckDuckGo), and UI automation (PyAutoGUI).',
+                'Passive wake-word and hotkey voice listener (SpeechRecognition, pynput) paired with Edge TTS / pyttsx3 speech output.',
+                'Desktop WebView HUD (PyWebView) exposing live system telemetry (psutil), kill-switch controls, and tiered confirmation prompts for high-impact actions.'
+            ],
+            techStack: ['Python', 'Google Gemini', 'PyWebView', 'SpeechRecognition', 'Edge TTS', 'PyAutoGUI', 'Docker'],
+            repoUrl: 'https://github.com/Nikhilbhati007/KANE-AI',
+            liveUrl: null
         }
     ],
 
